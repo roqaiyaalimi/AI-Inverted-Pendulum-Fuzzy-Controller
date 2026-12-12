@@ -224,9 +224,21 @@ These visualisations support analysis of the controller's mathematical behaviour
 - Automated regression testing.
 - Formal stability analysis.
 
+
 ## Project Visualisations
 
-Membership function graphs, control surface visualisations and simulation screenshots will be included here.
+### Fuzzy Membership Functions
+
+<img src="fuzzy-membership-functions.png" width="800">
+
+Five fuzzy membership functions used for both combined inputs X and Y.
+
+### 3D Control Surface
+
+<img src="control-surface.png" width="800">
+
+Three-dimensional visualisation of the relationship between pole angle, angular velocity and generated control force.
+
 
 ## Acknowledgements
 
